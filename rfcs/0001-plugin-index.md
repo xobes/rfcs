@@ -46,6 +46,7 @@ The generated files should be updated by a CI service upon every change to the M
 Each Plugin has its own Manifest, which contains a map with the following contents. Unless otherwise stated, the associated values are Strings.
 
 - `name`: A unique name identifying the Plugin.
+- `category`: [optional] A unique name identifying a category for which this Plugin belongs. Any number of categories may exist and there is no pre-defined list of possible categories.
 - `authors`: One or more authors of the Plugin, for example `Somename, SomeOtherName & Contributors`.
 - `homepage`: A valid URL pointing at a page containing more information about the Plugin.
 - `license`: A license identifier in accordance with the [SPDX license list](https://spdx.org/licenses/), or the string `ALL-RIGHTS-RESERVED`.
